@@ -1,0 +1,4 @@
+<!-- Replaced to disable the default 'N' logo. Add a custom favicon to /public and reference it in app/layout.tsx if desired. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
+  <rect width="180" height="180" fill="transparent" />
+</svg>
